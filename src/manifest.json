@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "version": 1,
+  "version": "1.2.0",
   "type": "APP",
   "desktop": {
     "js": [
@@ -11,9 +11,7 @@
   "config": {
     "html": "html/config.html",
     "js": [
-      "https://js.kintone.com/jquery/3.3.1/jquery.min.js",
-      "js/config.js",
-      "js/kintone-config-helper.js"
+      "js/config.js"
     ],
     "css": [
       "css/51-modern-default.css",
@@ -31,6 +29,6 @@
     "en": "This sample plug-in counts the number of rows you have in your table, and places that number in the specified field when you save your record."
   },
   "homepage_url": {
-    "en": "https://developer.kintone.io/hc/en-us/articles/115003487808"
+    "en": "https://kintone.dev/en/plugins/simple-samples/table-row-count-plug-in/"
   }
 }
